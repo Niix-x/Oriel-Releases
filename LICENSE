@@ -1,10 +1,11 @@
 Oriel Freeware License
 
-Copyright (c) 2026 Niixx_andria. All rights reserved.
+Copyright (c) 2026 Nix Andriamirija. All rights reserved.
 
 Oriel ("the Software") is free to download and use. This license covers the
 Software's installers and programs published in this repository and its
-releases.
+releases, and the version in the Microsoft Store ("Oriel Notch"). By installing
+or using the Software you accept these terms.
 
 1. You may
    - install and use the Software, at no cost, on any number of computers you
@@ -27,22 +28,38 @@ releases.
    mascot and its artwork.
 
 4. Third-party services. Some features use services run by others, such as
-   lyrics, weather, public holidays, calendars and Spotify. Their own terms
-   apply to them, and they may change or stop at any time.
+   lyrics, weather, public holidays and calendars. Their own terms
+   apply to them, and they may change or stop at any time. Oriel is not made,
+   endorsed or supported by Microsoft, Apple, Spotify or any of those services.
 
-5. No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+5. Open-source components. The Software includes open-source libraries. Each
+   is covered by its own license, which this license doesn't change; their
+   notices are in THIRD-PARTY-NOTICES.txt, published with the Software.
+
+6. Updates and data. The GitHub version checks for updates and can install
+   them (Settings > About turns the automatic check off); the Microsoft Store
+   version is updated by the Store. The Software sends one anonymous check-in a
+   day to count its users. What the Software sends, and to whom, is described
+   in the privacy policy (PRIVACY.md).
+
+7. Microsoft Store. If you got the Software from the Microsoft Store, the
+   Store's own terms also apply. Where they conflict with this license on how
+   you may use the Software, the Store's terms win.
+
+8. No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
    EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
    MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT.
 
-6. Limitation of liability. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY
+9. Limitation of liability. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY
    CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
    OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE
-   USE OF OR OTHER DEALINGS IN THE SOFTWARE.
+   USE OF OR OTHER DEALINGS IN THE SOFTWARE. Where the law doesn't allow
+   liability to be excluded, it is limited as far as the law allows.
 
-7. Ending. This license ends automatically if you break its terms. You must
-   then stop using the Software and delete every copy you have.
+10. Ending. This license ends automatically if you break its terms. You
+    must then stop using the Software and delete every copy you have.
 
-8. Changes. Later versions of the Software may come with updated terms. The
+11. Changes. Later versions of the Software may come with updated terms. The
    terms published with a version apply to that version.
 
 The repository's documentation and pictures (README, release notes, guides and

@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Niix-x/Oriel-Releases/releases/download/v1.2.0/OrielSetup-1.2.0.exe"><img src="assets/download.png" width="300" alt="Download Oriel 1.2.0 for Windows (4 MB, free)" /></a>
+  <a href="https://github.com/Niix-x/Oriel-Releases/releases/download/v1.2.1/OrielSetup-1.2.1.exe"><img src="assets/download.png" width="300" alt="Download Oriel 1.2.1 for Windows (4 MB, free)" /></a>
 </p>
 
 <p align="center">
@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <sub>Windows 10 (version 2004 or later) and Windows 11 · <a href="https://niix-x.github.io/Oriel-Releases/">Website</a> · <a href="https://github.com/Niix-x/Oriel-Releases/releases/tag/v1.2.0">Release notes</a></sub>
+  <sub>Windows 10 (version 2004 or later) and Windows 11 · <a href="https://niix-x.github.io/Oriel-Releases/">Website</a> · <a href="https://github.com/Niix-x/Oriel-Releases/releases/tag/v1.2.1">Release notes</a></sub>
 </p>
 
 https://github.com/user-attachments/assets/9e195c85-ced3-41a0-8d88-d8af86673a79
@@ -66,7 +66,7 @@ There are two ways to get Oriel:
 - **From the Microsoft Store.** [Get Oriel Notch](https://apps.microsoft.com/detail/9NRR2MQPZ9ZL), as it's called there. Microsoft signs it, so Windows shows no warning, and the Store keeps it up to date. It has everything except the corner tray and the option to show notifications only in Oriel.
 - **With the setup from GitHub**, in four steps:
 
-1. [Download OrielSetup-1.2.0.exe](https://github.com/Niix-x/Oriel-Releases/releases/download/v1.2.0/OrielSetup-1.2.0.exe).
+1. [Download OrielSetup-1.2.1.exe](https://github.com/Niix-x/Oriel-Releases/releases/download/v1.2.1/OrielSetup-1.2.1.exe).
 2. Open it. Windows may say *Windows protected your PC*, because the setup isn't signed yet: click **More info**, then **Run anyway**.
 3. Choose your options and click **Install**. Oriel installs for you only, without admin rights. Turning on notifications and calendar asks for permission once.
 4. Move your pointer to the top of the screen. Right-click the notch, or its tray icon, for Settings.
@@ -77,7 +77,7 @@ To remove Oriel, use **Settings > Apps > Installed apps** in Windows. Your tasks
 
 ## Privacy
 
-Oriel keeps everything on your PC: settings, tasks and your water and focus history in `%APPDATA%\Oriel`, and calendar links and Spotify sign-in in Windows Credential Manager. It goes online only for lyrics, the weather, public holidays, the calendar links you add, Spotify if you connect it, and GitHub once an hour to look for a new version of Oriel (Settings › About turns that off). The Microsoft Store version keeps its files in its own app folder and leaves updates to the Store. Read the [privacy policy](PRIVACY.md) for the details.
+Oriel keeps everything on your PC: settings, tasks and your water and focus history in `%APPDATA%\Oriel`, and calendar links in Windows Credential Manager. It goes online only for lyrics, the weather, public holidays, the calendar links you add, GitHub once an hour to look for a new version of Oriel, and once a day an anonymous check-in (a random ID, the version, GitHub or Store, Windows 10 or 11) so the number of users can be counted. Settings › About turns the update check off. The Microsoft Store version keeps its files in its own app folder and leaves updates to the Store. Read the [privacy policy](PRIVACY.md) for the details.
 
 ## Community
 
@@ -90,7 +90,9 @@ Read [Contributing](CONTRIBUTING.md), [Support](SUPPORT.md) and [Security](SECUR
 
 ## License
 
-Oriel is free to download and use, at home or at work. It may not be sold or redistributed elsewhere; see the [license](LICENSE).
+Oriel is free to download and use, at home or at work. It may not be sold or redistributed elsewhere; see the [license](LICENSE). The open-source libraries it uses are listed, with their licenses, in [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
+
+© 2026 Nix Andriamirija. All rights reserved.
 
 <br />
 

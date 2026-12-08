@@ -6,7 +6,8 @@ Only the latest Oriel release gets fixes. Please update before reporting.
 
 | Version | Supported |
 | ------- | --------- |
-| 1.1.x   | Yes       |
+| 1.2.x   | Yes       |
+| 1.1.x   | No        |
 | 1.0.x   | No        |
 
 ## Reporting a vulnerability

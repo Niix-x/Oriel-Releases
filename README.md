@@ -23,9 +23,13 @@ Oriel is a small notch that lives at the top of your screen. Hover it and it ope
 ## New in 1.2
 
 - **Lighter and smoother:** about a tenth of the CPU it used at rest, a third less memory, and animations that follow your screen's refresh, up to 240 Hz.
-- **Dock:** each app's volume and a Windows-style peek in its window previews, and Windows' taskbar that stays hidden.
+- **Dock:** each app's volume, music controls and a Windows-style peek in its window previews, progress bars for downloads and copies, drag a file onto an app to bring its window forward, and Windows' taskbar that stays hidden.
+- **Hide for 1 hour:** press Ctrl+Alt+H (or use the notch's right-click menu) while you share your screen or record.
+- **Safe from crashes:** settings are saved safely, with a spare copy and backups from the last 7 days.
+- **Corner tray:** keeps its icons through Explorer restarts, and now comes with the Microsoft Store version too.
 - **Notifications:** click one, in the notch or in the list, to open it.
 - **Settings:** float the notch over your apps, and Reduce motion.
+- **Follow Oriel** on [Instagram](https://www.instagram.com/oriel_notch/) and [Threads](https://www.threads.com/@oriel_notch).
 
 ## New in 1.1
 
@@ -63,7 +67,7 @@ Oriel is a small notch that lives at the top of your screen. Hover it and it ope
 
 There are two ways to get Oriel:
 
-- **From the Microsoft Store.** [Get Oriel Notch](https://apps.microsoft.com/detail/9NRR2MQPZ9ZL), as it's called there. Microsoft signs it, so Windows shows no warning, and the Store keeps it up to date. It has everything except the corner tray and the option to show notifications only in Oriel.
+- **From the Microsoft Store.** [Get Oriel Notch](https://apps.microsoft.com/detail/9NRR2MQPZ9ZL), as it's called there. Microsoft signs it, so Windows shows no warning, and the Store keeps it up to date. It has everything except the option to show notifications only in Oriel.
 - **With the setup from GitHub**, in four steps:
 
 1. [Download OrielSetup-1.2.2.exe](https://github.com/Niix-x/Oriel-Releases/releases/download/v1.2.2/OrielSetup-1.2.2.exe).

@@ -81,7 +81,7 @@ To remove Oriel, use **Settings > Apps > Installed apps** in Windows. Your tasks
 
 ## Privacy
 
-Oriel keeps everything on your PC: settings, tasks and your water and focus history in `%APPDATA%\Oriel`, and calendar links in Windows Credential Manager. It goes online only for lyrics, the weather, public holidays, the calendar links you add, GitHub once an hour to look for a new version of Oriel, once a day an anonymous check-in (a random ID, the version, GitHub or Store, Windows 10 or 11, and which features are on) so the number of users can be counted, and a short crash report after a crash. Settings › About turns the update check off. The Microsoft Store version keeps its files in its own app folder and leaves updates to the Store. Read the [privacy policy](PRIVACY.md) for the details.
+Oriel keeps everything on your PC: settings, tasks and your water and focus history in `%APPDATA%\Oriel`, and calendar links in Windows Credential Manager. It goes online only for lyrics, the weather, public holidays, the calendar links you add, GitHub once an hour to look for a new version of Oriel, once a day an anonymous check-in (a random ID, the version, GitHub or Store, Windows 10 or 11, which features are on and, on new installs, how the guided tour went) so the number of users can be counted, and a short report after a crash or a freeze. Settings › About turns the update check off. The Microsoft Store version keeps its files in its own app folder and leaves updates to the Store. Read the [privacy policy](PRIVACY.md) for the details.
 
 ## Community
 

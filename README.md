@@ -1,3 +1,5 @@
+# Oriel: a free Dynamic Island-style notch for Windows 11 and 10
+
 <p align="center">
   <img src="assets/hero.png" width="840" alt="Oriel, a living notch for Windows: the notch hangs from the top of the screen above the Oriel name, the duck peeks up, and the new dock runs along the bottom" />
 </p>
@@ -18,7 +20,7 @@ https://github.com/user-attachments/assets/9e195c85-ced3-41a0-8d88-d8af86673a79
 
 <br />
 
-Oriel is a small notch that lives at the top of your screen. Hover it and it opens: your music and its lyrics, a focus timer, your to-dos, water reminders, your calendar, your notifications and quick controls. Move away and it tucks back in. Since 1.1 it also brings a dock for your apps, a Launchpad and eight themes.
+Oriel is a free, Dynamic Island-style notch for Windows 11 and 10. Hover it and it opens: your music and its lyrics, a focus timer, your to-dos, water reminders, your calendar, your notifications and quick controls. Move away and it tucks back in. It also brings a dock for your apps, a Launchpad and eight themes.
 
 ## New in 1.2
 
@@ -101,3 +103,5 @@ Oriel is free to download and use, at home or at work. It may not be sold or red
 <br />
 
 <p align="center"><sub>Made with care by <a href="https://github.com/Niix-x">Niixx_andria</a></sub></p>
+
+<sub>Oriel is an independent app, not affiliated with Apple or Microsoft. Dynamic Island is a trademark of Apple Inc.</sub>

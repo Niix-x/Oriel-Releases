@@ -60,7 +60,8 @@ If Oriel 1.2.3 or later crashes, it writes a short note in its data folder (`cra
 
 - Oriel's version, GitHub or Microsoft Store, and Windows 10 or 11,
 - where in Oriel's code it stopped (a file and line of Oriel's source, or a program file name and position),
-- the error message, with file paths and anything in quotes taken out first, so names of your files, songs or apps aren't sent.
+- the error message, with file paths and anything in quotes taken out first, so names of your files, songs or apps aren't sent,
+- from version 1.2.8, for some crashes, how Oriel got there: positions in Oriel's own program file and in Windows' (such as `ntdll.dll`). Files from any other program are only called "other" in this list.
 
 Crash reports carry no ID, so they can't be linked to your check-ins or to each other. The counter also keeps the country they come from, never the IP address. They are deleted after 90 days. Only installed copies send them.
 

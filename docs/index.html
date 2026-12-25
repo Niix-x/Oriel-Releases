@@ -12,7 +12,7 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Oriel: a free, living notch for Windows 11 and 10">
 <meta property="og:description" content="Music and lyrics, focus, to-dos, a dock and a Launchpad, one hover away. Free for Windows 10 and 11.">
-<meta property="og:image" content="https://niix-x.github.io/Oriel-Releases/assets/social-preview.png">
+<meta property="og:image" content="https://niix-x.github.io/Oriel-Releases/assets/link-preview.png">
 <meta property="og:url" content="https://niix-x.github.io/Oriel-Releases/">
 <meta name="twitter:card" content="summary_large_image">
 <style>
@@ -93,7 +93,8 @@
   .section-lead { color: var(--sub); max-width: 640px; margin: 0; font-size: 19px; }
   .center { text-align: center; } .center .section-lead { margin: 0 auto; }
 
-  .shots { display: grid; gap: 28px; margin-top: 40px; }
+  .shots { display: grid; gap: 24px; margin-top: 40px; }
+  @media (min-width: 760px) { .shots { grid-template-columns: 1fr 1fr; } .shots .full { grid-column: 1 / -1; } }
   .shot { border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); box-shadow: 0 20px 60px rgba(4, 5, 26, 0.45); }
 
   .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; margin-top: 40px; }
@@ -165,8 +166,8 @@
     </div>
     <p class="meta"><span class="js-version">Free</span> · Windows 10 (2004+) and 11 · No account, no ads</p>
     <div class="video">
-      <video controls preload="none" playsinline poster="assets/promo-cover.webp" aria-label="Oriel's promo video: the notch, the dock, the Launchpad and themes">
-        <source src="assets/oriel-promo.mp4" type="video/mp4">
+      <video controls preload="none" playsinline poster="assets/shot-notch.webp" aria-label="Oriel in 50 seconds: the notch and its pages, the dock, the Launchpad and themes">
+        <source src="assets/oriel-presentation.mp4" type="video/mp4">
       </video>
     </div>
   </div>
@@ -193,9 +194,9 @@
       <h2>More than a notch.</h2>
       <p class="section-lead">A dock on the bottom edge, all your apps in a Launchpad, and eight looks to choose from.</p>
       <div class="shots">
-        <img class="shot" src="assets/feature-dock.webp" width="1680" height="600" loading="lazy" alt="Dock: your apps on the bottom edge, shaped like the notch, with icons that swell under the pointer">
-        <img class="shot" src="assets/feature-launchpad.webp" width="1680" height="780" loading="lazy" alt="Launchpad: all your apps in 17 categories, with folders, pinned apps and a search that forgives typos">
-        <img class="shot" src="assets/feature-themes.webp" width="1680" height="860" loading="lazy" alt="Themes: Dark, Slate, Carbon, Light, Liquid Glass, Frosted Glass and Smoked Glass">
+        <img class="shot" src="assets/shot-dock.webp" width="1680" height="945" loading="lazy" alt="A dock for your apps: Oriel's dock on the bottom edge, with a dot under each open app">
+        <img class="shot" src="assets/shot-launchpad.webp" width="1680" height="945" loading="lazy" alt="All your apps, sorted: the Launchpad with apps grouped by category and a search box">
+        <img class="shot full" src="assets/shot-themes.webp" width="1680" height="945" loading="lazy" alt="Make it yours: the Control page in the Dark, Light, Slate and Carbon themes, four of Oriel's eight">
       </div>
     </div>
   </section>
@@ -206,9 +207,12 @@
       <h2>Everything, one hover away.</h2>
       <p class="section-lead">Pages you flip through with the wheel or the arrows, each one built for a glance.</p>
       <div class="shots">
-        <img class="shot" src="assets/feature-focus.webp" width="1680" height="600" loading="lazy" alt="Focus: a Pomodoro timer in the notch, with breaks, cycles and a week of progress">
-        <img class="shot" src="assets/feature-tasks.webp" width="1680" height="600" loading="lazy" alt="To-dos: add a task with a time and Oriel reminds you when it's due">
-        <img class="shot" src="assets/feature-control.webp" width="1680" height="600" loading="lazy" alt="Control: volume, brightness, Wi-Fi, Bluetooth and power">
+        <img class="shot" src="assets/shot-focus.webp" width="1680" height="945" loading="lazy" alt="Stay in focus: a Pomodoro timer in the notch, with breaks and today's sessions">
+        <img class="shot" src="assets/shot-todo.webp" width="1680" height="945" loading="lazy" alt="Just type it: a to-do list in the notch, with a time on the first task">
+        <img class="shot" src="assets/shot-calendar.webp" width="1680" height="945" loading="lazy" alt="See what's next: today's events beside the month">
+        <img class="shot" src="assets/shot-control.webp" width="1680" height="945" loading="lazy" alt="Quick controls, close by: volume, brightness, Wi-Fi, Bluetooth and more">
+        <img class="shot" src="assets/shot-lyrics.webp" width="1680" height="945" loading="lazy" alt="Lyrics that follow along: synced lyrics lighting up beside the song">
+        <img class="shot" src="assets/shot-water.webp" width="1680" height="945" loading="lazy" alt="Remember to drink: today's water, the goal and a 6-day streak">
       </div>
       <div class="grid">
         <div class="card"><div class="ico" style="background: rgba(167,139,250,.18)">🎵</div><h3>Music and lyrics</h3><p>Spotify, your browser or any player, with synced lyrics that light up as they're sung.</p></div>

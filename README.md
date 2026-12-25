@@ -1,7 +1,7 @@
 # Oriel: a free Dynamic Island-style notch for Windows 11 and 10
 
 <p align="center">
-  <img src="assets/hero.png" width="840" alt="Oriel, a living notch for Windows: the notch hangs from the top of the screen above the Oriel name, the duck peeks up, and the new dock runs along the bottom" />
+  <img src="assets/shot-notch.png" width="840" alt="A living notch for Windows: the notch open on its music page at the top of the screen" />
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
   <sub>Windows 10 (version 2004 or later) and Windows 11 · <a href="https://niix-x.github.io/Oriel-Releases/">Website</a> · <a href="https://github.com/Niix-x/Oriel-Releases/releases/tag/v1.2.8">Release notes</a></sub>
 </p>
 
-https://github.com/user-attachments/assets/9e195c85-ced3-41a0-8d88-d8af86673a79
+https://github.com/user-attachments/assets/7dcdce8b-a9c6-4e77-99f6-b8371c09749f
 
 <br />
 
@@ -35,19 +35,29 @@ Oriel is a free, Dynamic Island-style notch for Windows 11 and 10. Hover it and 
 
 ## New in 1.1
 
-<p align="center"><img src="assets/feature-dock.png" width="840" alt="Dock: your apps on the bottom edge, shaped like the notch, with icons that swell under the pointer" /></p>
+<p align="center">
+  <img src="assets/shot-dock.png" width="49%" alt="A dock for your apps: Oriel's dock on the bottom edge, with a dot under each open app" />
+  <img src="assets/shot-launchpad.png" width="49%" alt="All your apps, sorted: the Launchpad with apps grouped by category and a search box" />
+</p>
 
-<p align="center"><img src="assets/feature-launchpad.png" width="840" alt="Launchpad: all your apps in 17 categories, with folders, pinned apps and a search that forgives typos" /></p>
-
-<p align="center"><img src="assets/feature-themes.png" width="840" alt="Themes: the notch in Dark, Slate, Carbon, Light, Liquid Glass, Frosted Glass and Smoked Glass" /></p>
+<p align="center"><img src="assets/shot-themes.png" width="840" alt="Make it yours: the Control page in the Dark, Light, Slate and Carbon themes, four of Oriel's eight" /></p>
 
 ## In the notch
 
-<p align="center"><img src="assets/feature-focus.png" width="840" alt="Focus: a Pomodoro timer in the notch, with breaks, cycles and a week of progress" /></p>
+<p align="center">
+  <img src="assets/shot-focus.png" width="49%" alt="Stay in focus: a Pomodoro timer in the notch, with breaks and today's sessions" />
+  <img src="assets/shot-todo.png" width="49%" alt="Just type it: a to-do list in the notch, with a time on the first task" />
+</p>
 
-<p align="center"><img src="assets/feature-tasks.png" width="840" alt="To-dos: add a task with a time and Oriel reminds you when it's due" /></p>
+<p align="center">
+  <img src="assets/shot-calendar.png" width="49%" alt="See what's next: today's events beside the month" />
+  <img src="assets/shot-control.png" width="49%" alt="Quick controls, close by: volume, brightness, Wi-Fi, Bluetooth and more" />
+</p>
 
-<p align="center"><img src="assets/feature-control.png" width="840" alt="Control: volume, brightness, Wi-Fi, Bluetooth and power, one hover away" /></p>
+<p align="center">
+  <img src="assets/shot-lyrics.png" width="49%" alt="Lyrics that follow along: synced lyrics lighting up beside the song" />
+  <img src="assets/shot-water.png" width="49%" alt="Remember to drink: today's water, the goal and a 6-day streak" />
+</p>
 
 ### And there's more
 

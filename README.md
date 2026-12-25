@@ -16,7 +16,7 @@
   <sub>Windows 10 (version 2004 or later) and Windows 11 · <a href="https://niix-x.github.io/Oriel-Releases/">Website</a> · <a href="https://github.com/Niix-x/Oriel-Releases/releases/tag/v1.2.8">Release notes</a></sub>
 </p>
 
-https://github.com/user-attachments/assets/7dcdce8b-a9c6-4e77-99f6-b8371c09749f
+https://github.com/user-attachments/assets/31c60b92-d8a1-480e-ac8a-c8bedbb6f760
 
 <br />
 
